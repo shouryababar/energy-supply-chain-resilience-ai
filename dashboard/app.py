@@ -5,6 +5,9 @@ import pandas as pd
 import streamlit as st
 import plotly.graph_objects as go
 import plotly.express as px
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scenarios.scenario_model import DisruptionScenarioModeller
 from scenarios.procurement_orchestrator import AdaptiveProcurementOrchestrator
 
