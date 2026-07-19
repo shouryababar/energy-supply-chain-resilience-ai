@@ -1,0 +1,63 @@
+# assumptions.yaml - Economic and operational model parameters for energy supply chain resilience.
+# All values are editable to calibrate the model for demo purposes.
+
+# Global Oil Market Parameters
+global_baseline_supply_mbpd: 100.0   # Global oil production/consumption baseline in million barrels per day
+global_elasticity: -0.05             # Global price elasticity of demand (simplifying assumption: % dPrice = % dSupply / Elasticity)
+
+# Indian Energy Profile Baselines
+india_import_baseline_mbpd: 5.0      # Daily crude oil import volume for India
+usd_to_inr_exchange_rate: 83.50      # Currency exchange rate (USD to INR)
+liters_per_barrel: 159.0             # Physical conversion constant
+
+# India Retail Fuel Pricing Cost Build-up Parameters (INR per Liter)
+refinery_processing_cost_inr: 4.50   # Marketing, refining cost, and entry margins per liter
+dealer_commission_petrol_inr: 3.80   # Dealer commission for Petrol
+dealer_commission_diesel_inr: 2.60   # Dealer commission for Diesel
+excise_duty_petrol_inr: 19.90        # Central Government Excise Duty on Petrol
+excise_duty_diesel_inr: 15.80        # Central Government Excise Duty on Diesel
+vat_rate_petrol: 0.20                # State Government VAT percentage on Petrol (applied to cost + excise + commission)
+vat_rate_diesel: 0.16                # State Government VAT percentage on Diesel (applied to cost + excise + commission)
+price_pass_through_factor: 0.90      # Proportion of crude price change passed to retail prices (mitigated by government interventions)
+
+# Supply Chain and Refinery Parameters
+hormuz_import_share: 0.60            # Proportion of Indian crude imports transiting the Strait of Hormuz
+red_sea_import_share: 0.20           # Proportion of Indian crude imports transiting the Red Sea / Bab-el-Mandeb
+cape_reroute_shipping_premium: 8.50  # Extra freight/insurance cost per barrel for rerouting via Cape of Good Hope ($/bbl)
+
+# Strategic Petroleum Reserve (SPR) Mitigation
+spr_total_capacity_mb: 39.0          # Total India Strategic Petroleum Reserve capacity in million barrels
+spr_max_release_rate_mbpd: 1.20      # Maximum drawdown rate from SPR in million barrels per day
+refinery_flexibility_factor: 0.05    # Native substitution/blending capacity to absorb supply shortfalls (as a percentage of normal run rate)
+
+# Alternative Crude Sources for Procurement Orchestrator
+alternative_crudes:
+  Saudi Arab Light:
+    price_differential_usd: -1.50   # discount relative to Brent
+    refinery_compatibility: 0.95    # compatibility percentage
+    availability_baseline: 0.90     # normal tanker availability
+    availability_hormuz_closure: 0.10
+    availability_red_sea_suspension: 0.50
+    availability_opec_cut: 0.60
+  Russia Urals:
+    price_differential_usd: -6.00   # sanctions discount
+    refinery_compatibility: 0.85
+    availability_baseline: 0.80
+    availability_hormuz_closure: 0.80
+    availability_red_sea_suspension: 0.40
+    availability_opec_cut: 0.80
+  US WTI:
+    price_differential_usd: -3.00
+    refinery_compatibility: 0.70
+    availability_baseline: 0.85
+    availability_hormuz_closure: 0.90
+    availability_red_sea_suspension: 0.85
+    availability_opec_cut: 0.90
+  West Africa Bonny:
+    price_differential_usd: 1.00    # premium
+    refinery_compatibility: 0.80
+    availability_baseline: 0.75
+    availability_hormuz_closure: 0.75
+    availability_red_sea_suspension: 0.75
+    availability_opec_cut: 0.75
+

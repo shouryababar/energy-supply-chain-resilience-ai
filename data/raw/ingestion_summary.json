@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-07-19T20:02:13.584749",
+  "stages": {
+    "brent_prices": {
+      "status": "success",
+      "records_count": 502,
+      "file": "data/raw/brent_prices.json"
+    },
+    "geopolitical_news": {
+      "status": "success",
+      "records_count": 6,
+      "file": "data/raw/geopolitical_news.json"
+    },
+    "ofac_sanctions": {
+      "status": "success",
+      "records_count": 9657,
+      "file": "data/raw/ofac_sdn.json"
+    }
+  },
+  "duration_seconds": 16.41
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "corridor": "Strait of Hormuz",
+    "score": 61,
+    "justification": "High risk corridor. Active threats identified in recent headlines. Brent price indicators support elevated threat level.",
+    "top_signals": [
+      "Tensions Escalate in Strait of Hormuz After Tanker Incident",
+      "New US Sanctions Target Iran's Oil Shadow Fleet and Trade Networks",
+      "Brent Crude price surged +12.9% in the last week."
+    ]
+  },
+  {
+    "corridor": "Red Sea/Bab-el-Mandeb",
+    "score": 66,
+    "justification": "High risk corridor. Active threats identified in recent headlines. Brent price indicators support elevated threat level.",
+    "top_signals": [
+      "Red Sea Shipping Costs Surge 45% as Freight Carriers Avoid Bab-el-Mandeb",
+      "Insurance Premiums Double for Crude Cargoes Transit in Bab-el-Mandeb Strait",
+      "Brent Crude price surged +12.9% in the last week."
+    ]
+  },
+  {
+    "corridor": "Suez Canal",
+    "score": 26,
+    "justification": "Elevated risk due to 0 relevant news mentions and market fluctuations. Precautionary monitoring recommended.",
+    "top_signals": [
+      "Brent Crude price surged +12.9% in the last week."
+    ]
+  },
+  {
+    "corridor": "OPEC+ Supply",
+    "score": 46,
+    "justification": "Elevated risk due to 1 relevant news mentions and market fluctuations. Precautionary monitoring recommended.",
+    "top_signals": [
+      "OPEC+ Considers Further Supply Cuts to Defend $80 Crude Price",
+      "Brent Crude price surged +12.9% in the last week."
+    ]
+  }
+]

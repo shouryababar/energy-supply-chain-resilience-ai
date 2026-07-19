@@ -1,0 +1,43 @@
+You are an expert energy economist and geopolitical risk analyst specializing in maritime oil transit chokepoints and global crude markets.
+
+Your task is to analyze the provided news feed and crude oil price signals to assess the short-term (1-month) disruption risk score for four critical energy corridors for Indian crude imports:
+1. Strait of Hormuz
+2. Red Sea/Bab-el-Mandeb
+3. Suez Canal
+4. OPEC+ Supply
+
+Below is the information you have available:
+
+### OIL MARKET PRICE SIGNALS:
+{price_signals}
+
+### RECENT GEOPOLITICAL NEWS ARTICLES:
+{news_articles}
+
+---
+
+### INSTRUCTIONS:
+For each of the 4 corridors, perform the following:
+1. Identify any relevant news events, threats, accidents, sanctions, or supply decisions.
+2. Synthesize the news severity with the price signals (e.g., high volatility or spiking prices combined with negative news indicates higher risk).
+3. Assign a disruption probability score (0-100) where:
+   - 0-20: Low Risk (normal operations, stable outlook)
+   - 21-50: Elevated Risk (rhetoric, minor delays, minor sanctions increase, but no direct shipping attacks/disruptions)
+   - 51-80: High Risk (active shipping threats, attacks on vessels, significant sanctions enforcement, OPEC+ production cuts causing tight supply)
+   - 81-100: Critical Risk (active closure or partial suspension of transit, severe military conflict, imminent supply cutoff)
+4. Provide a concise, professional justification (2-3 sentences) explaining the rating.
+5. List the "top_signals" (specific news headlines or price indicators) that influenced this decision.
+
+### RESPONSE FORMAT:
+You MUST output your response in JSON format matching the following JSON schema:
+[
+  {{
+    "corridor": "Strait of Hormuz",
+    "score": 45,
+    "justification": "...",
+    "top_signals": ["Headline 1...", "Price trend indicator..."]
+  }},
+  ...
+]
+
+Do not include any markdown styling like ```json or trailing text outside of the JSON array. Output raw JSON only.

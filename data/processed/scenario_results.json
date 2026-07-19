@@ -1,0 +1,83 @@
+{
+  "Hormuz Partial Closure": {
+    "scenario": "Hormuz Partial Closure",
+    "inputs": {
+      "global_supply_reduction_mbpd": 6.0,
+      "transit_premium_usd": 0.0,
+      "india_raw_shortfall_mbpd": 0.9
+    },
+    "brent_crude": {
+      "base_price": 88.1,
+      "scenario_price": 193.82,
+      "delta": 105.72
+    },
+    "retail_impact": {
+      "petrol_base": 83.27,
+      "petrol_scenario": 143.23,
+      "petrol_delta": 59.96,
+      "diesel_base": 74.34,
+      "diesel_scenario": 132.31,
+      "diesel_delta": 57.97
+    },
+    "refinery_stress": {
+      "spr_release_mbpd": 0.9,
+      "flexibility_mbpd": 0.25,
+      "net_shortfall_mbpd": 0.0,
+      "run_rate_percent": 100.0
+    }
+  },
+  "Red Sea Suspension": {
+    "scenario": "Red Sea Suspension",
+    "inputs": {
+      "global_supply_reduction_mbpd": 1.5,
+      "transit_premium_usd": 8.5,
+      "india_raw_shortfall_mbpd": 1.0
+    },
+    "brent_crude": {
+      "base_price": 88.1,
+      "scenario_price": 123.03,
+      "delta": 34.93
+    },
+    "retail_impact": {
+      "petrol_base": 83.27,
+      "petrol_scenario": 103.08,
+      "petrol_delta": 19.81,
+      "diesel_base": 74.34,
+      "diesel_scenario": 93.49,
+      "diesel_delta": 19.15
+    },
+    "refinery_stress": {
+      "spr_release_mbpd": 1.0,
+      "flexibility_mbpd": 0.25,
+      "net_shortfall_mbpd": 0.0,
+      "run_rate_percent": 100.0
+    }
+  },
+  "OPEC+ Emergency Cut": {
+    "scenario": "OPEC+ Emergency Cut",
+    "inputs": {
+      "global_supply_reduction_mbpd": 2.0,
+      "transit_premium_usd": 0.0,
+      "india_raw_shortfall_mbpd": 0.1
+    },
+    "brent_crude": {
+      "base_price": 88.1,
+      "scenario_price": 123.34,
+      "delta": 35.24
+    },
+    "retail_impact": {
+      "petrol_base": 83.27,
+      "petrol_scenario": 103.25,
+      "petrol_delta": 19.98,
+      "diesel_base": 74.34,
+      "diesel_scenario": 93.66,
+      "diesel_delta": 19.32
+    },
+    "refinery_stress": {
+      "spr_release_mbpd": 0.1,
+      "flexibility_mbpd": 0.25,
+      "net_shortfall_mbpd": 0.0,
+      "run_rate_percent": 100.0
+    }
+  }
+}
